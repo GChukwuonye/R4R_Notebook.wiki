@@ -2,11 +2,7 @@ For this week, I watched the recorded video of FOSS since last week session beca
 
 For documentation, people use stack overflow, quarto, google drive, iCloud, box folder, github wikis, one note, using recorded videos and SOP for direction, nested folders of related google page bookmarks. Effective documentation is important to do open, reproducible science. When information is well documented, the owner will be able to come back after several years and still understand stuffs, and even others will be able to use the documented items. They talked a lot about some documentation softwares for data science including R markdown. These are tools that I do not currently use, but will love to play around with a bit.
 
-I explored the r documentation for function and dataset
+I explored the r documentation for function and dataset. It us interesting that for however long I have been using R, I have never used the documentation tool. I also tried working with markdown this week. It was interesting and this is a tool I want to actually work with in my next project.
+In the conversation with Greg, we explored potential topics for the capstone projects. I do not have this clearly figured out but I know skills I want to improve upon. Last week, I talked about my advisor wanting me to share my codes and documentation as a barcode link in my poster for an upcoming conference. That made me realize how messy my codes are and how nonexistent my documentation skills are. I might try to clean uo my codes and use markdown for documenting properly and making research objects for this project. A fellow in my cohort sent me some useful materials which uses Cookiecutter but I need to find an alternative which works with R.  My other idea was to make a personal website using GitHub to showcase all my projects but I am put off by how much time but will take and thinking about value-add to my current work. I would like to work on a project that makes my life easier right now and then I can work on the personal website over the holiday, when any schedule frees up. I also thought about creating a GitHub repository for my new project. A repository that has all the framework for version control, markdown and documentation, and to utilize some of the project management tools we have discussed in FOSS.
 
- and markdown
-Make a research object for my project harvest dataset so it can make my writing process easy for me
-personal website using GitHub to showcase my projects
-Or I can do a GitHub repository for the wildfire project to discuss version control, markdown and documentation
-project ideas
-readme for onboarding
+One thing I realized while thinking about what to do, was how little I know about open science and how much more I need to study, research and work to bring myself up to the level the other fellows in my cohort are in.
